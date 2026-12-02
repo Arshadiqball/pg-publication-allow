@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "invoices_pub",
+    "audit_pub"
+  ],
+  "used": [
+    "invoices_pub"
+  ]
+}
